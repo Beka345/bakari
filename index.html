@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My heart</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 25px;
+      max-width: 360px;
+      width: 100%;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 280px;
+      border-radius: 15px;
+      margin: 10px auto 20px;
+      display: block;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: #ff4b5c;
+      color: #fff;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    button:hover {
+      background: #ff1e38;
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>I LOVE U❤️</h1>
+    <p>would u be mine😘</p>
+
+    <img src="birthday.jpg" alt="Birthday Photo">
+
+    <button onclick="playSong()">▶ Play Song</button>
+
+    <audio id="birthdaySong">
+      <source src="song.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function playSong() {
+      document.getElementById("birthdaySong").play();
+    }
+  </script>
+
+</body>
+</html>
